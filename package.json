@@ -2,13 +2,13 @@
   "name": "game-rock-paper-scissors",
   "version": "1.0.0",
   "description": "This game will be played against the computer. You will write a function that randomly returns \"rock\", \"paper\" or \"scissors\".",
-  "homepage": "https://github.com/mhafez1978/game-rock-papers-scissors#readme",
+  "homepage": "https://github.com/alexarslan/game-rock-papers-scissors#readme",
   "bugs": {
-    "url": "https://github.com/mhafez1978/game-rock-papers-scissors/issues"
+    "url": "https://github.com/alexarslan/game-rock-papers-scissors/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mhafez1978/game-rock-papers-scissors.git"
+    "url": "git+https://github.com/alexarslan/game-rock-papers-scissors.git"
   },
   "type": "module",
   "main": "index.ts",
